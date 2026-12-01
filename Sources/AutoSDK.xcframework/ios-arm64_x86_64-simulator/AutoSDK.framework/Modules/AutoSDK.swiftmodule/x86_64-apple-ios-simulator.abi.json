@@ -14865,8 +14865,8 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "AutoSDK",
         "declAttributes": [
@@ -26720,7 +26720,7 @@
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CoreDataManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 10461,
+      "offset": 10940,
       "length": 4,
       "value": "true"
     },
@@ -27042,9 +27042,37 @@
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/HealthCheckManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 293,
+      "offset": 297,
       "length": 4,
       "value": "1800"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/HealthCheckManager.swift",
+      "kind": "StringLiteral",
+      "offset": 349,
+      "length": 25,
+      "value": "\"health_last_snapshot_at\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/HealthCheckManager.swift",
+      "kind": "StringLiteral",
+      "offset": 417,
+      "length": 34,
+      "value": "\"health_last_successful_upload_at\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/HealthCheckManager.swift",
+      "kind": "StringLiteral",
+      "offset": 487,
+      "length": 23,
+      "value": "\"health_upload_pending\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/HealthCheckManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 576,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/EventCollector.swift",
@@ -27511,28 +27539,28 @@
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6190,
+      "offset": 6286,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6207,
+      "offset": 6303,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6227,
+      "offset": 6323,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6246,
+      "offset": 6342,
       "length": 3,
       "value": "100"
     }
