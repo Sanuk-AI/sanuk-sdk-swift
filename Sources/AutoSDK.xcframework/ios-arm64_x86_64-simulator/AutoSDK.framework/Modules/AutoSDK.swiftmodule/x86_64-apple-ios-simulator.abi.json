@@ -460,6 +460,13 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "AutoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "AutoSDK",
         "declAttributes": [
           "RawDocComment"
@@ -24037,6 +24044,251 @@
       "value": "0"
     },
     {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 455,
+      "length": 9,
+      "value": "1000000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1855,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "StringLiteral",
+      "offset": 5147,
+      "length": 20,
+      "value": "\"confirmed_reversal\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "StringLiteral",
+      "offset": 5197,
+      "length": 21,
+      "value": "\"below_minimum_speed\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "StringLiteral",
+      "offset": 5246,
+      "length": 18,
+      "value": "\"insufficient_gps\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "StringLiteral",
+      "offset": 5294,
+      "length": 21,
+      "value": "\"no_sustained_change\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "StringLiteral",
+      "offset": 5342,
+      "length": 17,
+      "value": "\"speed_increased\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6050,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "FloatLiteral",
+      "offset": 6710,
+      "length": 3,
+      "value": "4.0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "FloatLiteral",
+      "offset": 6759,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "FloatLiteral",
+      "offset": 6806,
+      "length": 3,
+      "value": "2.0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6859,
+      "length": 13,
+      "value": "6000000000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6928,
+      "length": 13,
+      "value": "3000000000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6995,
+      "length": 13,
+      "value": "3000000000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7054,
+      "length": 13,
+      "value": "1000000000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7113,
+      "length": 13,
+      "value": "3000000000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "Array",
+      "offset": 7339,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7422,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12170,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12205,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12242,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12283,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12363,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12403,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12449,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12486,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12521,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12556,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12598,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12636,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12673,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12718,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "Dictionary",
+      "offset": 12786,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12829,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/CollisionDetection.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12899,
+      "length": 3,
+      "value": "120"
+    },
+    {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripStartContext.swift",
       "kind": "BooleanLiteral",
       "offset": 88,
@@ -26362,190 +26614,253 @@
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "FloatLiteral",
+      "offset": 710,
+      "length": 4,
+      "value": "0.01"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "IntegerLiteral",
-      "offset": 936,
+      "offset": 1153,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "StringLiteral",
-      "offset": 1091,
+      "offset": 1308,
       "length": 29,
       "value": "\"sdk_current_distance_meters\""
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 1218,
+      "offset": 1435,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "IntegerLiteral",
-      "offset": 1274,
+      "offset": 1491,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "StringLiteral",
-      "offset": 1378,
+      "offset": 1595,
       "length": 13,
       "value": "\"eventNumber\""
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "IntegerLiteral",
-      "offset": 1303,
+      "offset": 1520,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "IntegerLiteral",
-      "offset": 1460,
+      "offset": 1677,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 1489,
+      "offset": 1706,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 1556,
+      "offset": 1773,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "FloatLiteral",
-      "offset": 1598,
+      "offset": 1815,
       "length": 5,
       "value": "39.24"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "FloatLiteral",
-      "offset": 1661,
+      "offset": 1914,
+      "length": 5,
+      "value": "39.24"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1942,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2052,
       "length": 4,
-      "value": "50.0"
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2119,
+      "length": 13,
+      "value": "1000000000"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 1933,
+      "offset": 2534,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "FloatLiteral",
-      "offset": 1972,
+      "offset": 2573,
       "length": 3,
       "value": "3.5"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "FloatLiteral",
-      "offset": 2040,
+      "offset": 2641,
       "length": 5,
       "value": "300.0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "IntegerLiteral",
-      "offset": 2078,
+      "offset": 2679,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "IntegerLiteral",
-      "offset": 2109,
+      "offset": 2710,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "FloatLiteral",
-      "offset": 2159,
+      "offset": 2760,
       "length": 4,
       "value": "9.81"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "StringLiteral",
-      "offset": 2265,
+      "offset": 2866,
       "length": 49,
       "value": "\"Device is \""
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "StringLiteral",
-      "offset": 2291,
+      "offset": 2892,
       "length": 10,
       "value": "\"unlocked\""
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "StringLiteral",
-      "offset": 2304,
+      "offset": 2905,
       "length": 8,
       "value": "\"locked\""
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "StringLiteral",
-      "offset": 2313,
+      "offset": 2914,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 2223,
+      "offset": 2824,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 2363,
+      "offset": 2964,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 2406,
+      "offset": 3007,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "FloatLiteral",
-      "offset": 2456,
+      "offset": 3057,
       "length": 3,
       "value": "2.2"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "IntegerLiteral",
-      "offset": 2549,
-      "length": 1,
-      "value": "3"
+      "offset": 3170,
+      "length": 5,
+      "value": "3000"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
       "kind": "BooleanLiteral",
-      "offset": 3787,
+      "offset": 4400,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 17500,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17568,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "StringLiteral",
+      "offset": 17592,
+      "length": 42,
+      "value": "\"Phone-use state: inactive reason=expired\""
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 17750,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/TripRecorder.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17765,
       "length": 5,
       "value": "false"
     },
@@ -27539,28 +27854,28 @@
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6286,
+      "offset": 6345,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6303,
+      "offset": 6362,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6323,
+      "offset": 6382,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Volumes\/Macintosh_HD\/Users\/user294468\/Developer\/sanuk-sdk-ios\/AutoSDK\/Core\/LocationManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 6342,
+      "offset": 6401,
       "length": 3,
       "value": "100"
     }
