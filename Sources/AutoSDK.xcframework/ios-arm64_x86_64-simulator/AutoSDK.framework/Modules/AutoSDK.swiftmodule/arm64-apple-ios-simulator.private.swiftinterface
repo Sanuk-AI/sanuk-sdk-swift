@@ -677,6 +677,10 @@ extension AutoSDK.Permission {
   override public init()
   @objc deinit
 }
+@_hasMissingDesignatedInitializers public class Log {
+  public class func i(_ object: Any, filename: Swift.String = #file, line: Swift.Int = #line, column: Swift.Int = #column, funcName: Swift.String = #function)
+  @objc deinit
+}
 public enum HealthStatus {
   case unavailable, unknown, denied, active, partiallyActive
   public static func == (a: AutoSDK.HealthStatus, b: AutoSDK.HealthStatus) -> Swift.Bool
